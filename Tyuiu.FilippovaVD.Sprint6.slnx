@@ -14,4 +14,9 @@
     <Project Path="Tyuiu.FilippovaVD.Sprint6.Task2.V29.Test/Tyuiu.FilippovaVD.Sprint6.Task2.V29.Test.csproj" Id="90ef5118-79df-4e4f-ba9e-a6566f29c84c" />
     <Project Path="Tyuiu.FilippovaVD.Sprint6.Task2.V29/Tyuiu.FilippovaVD.Sprint6.Task2.V29.csproj" Id="03d8a513-7db0-4508-b811-cc9168e6d831" />
   </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.FilippovaVD.Sprint6.Task3.V5.Lib/Tyuiu.FilippovaVD.Sprint6.Task3.V5.Lib.csproj" Id="5f3cee4c-8619-4ee6-9b51-f599113a46a3" />
+    <Project Path="Tyuiu.FilippovaVD.Sprint6.Task3.V5.Test/Tyuiu.FilippovaVD.Sprint6.Task3.V5.Test.csproj" Id="09b7c884-9964-4762-89a6-167928d001b2" />
+    <Project Path="Tyuiu.FilippovaVD.Sprint6.Task3.V5/Tyuiu.FilippovaVD.Sprint6.Task3.V5.csproj" Id="a8c9d7aa-6bb2-457a-a68a-a71e0aaf15e6" />
+  </Folder>
 </Solution>
